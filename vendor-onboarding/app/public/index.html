@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vendor Onboarding</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Sage's AI vendor network</p>
+      <h1>Vendor onboarding</h1>
+      <p class="sub">A short form, then a 15 to 20 minute interview about the one service you most want clients for.</p>
+    </header>
+
+    <ol class="steps" aria-label="Progress">
+      <li data-step="form">Form</li>
+      <li data-step="interview">Interview</li>
+      <li data-step="review">Review</li>
+      <li data-step="submitted">Done</li>
+    </ol>
+
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section id="form-view" hidden>
+      <form id="intake" novalidate></form>
+    </section>
+
+    <section id="interview-view" hidden>
+      <div class="progress"><div class="bar"><span id="progress-fill"></span></div><span id="progress-label"></span></div>
+      <div id="chat" class="chat" aria-live="polite"></div>
+      <form id="answer-form" class="composer">
+        <textarea id="answer" rows="3" placeholder="Type your answer. Enter sends, Shift+Enter for a new line." maxlength="4000"></textarea>
+        <div class="row">
+          <button type="button" id="skip" class="ghost">Skip question</button>
+          <button type="button" id="save-later" class="ghost">Save and come back later</button>
+          <button type="button" id="retry" class="ghost" hidden>Retry</button>
+          <button type="submit" id="send">Send</button>
+        </div>
+      </form>
+      <div id="resume-box" class="note" hidden>
+        <p>Bookmark this link to pick up where you left off:</p>
+        <p><input id="resume-link" readonly> <button type="button" id="copy-link" class="ghost">Copy</button></p>
+      </div>
+    </section>
+
+    <section id="review-view" hidden>
+      <p class="note">Here's the draft brief Sage's marketers would read. Check it carefully.</p>
+      <article id="brief" class="brief"></article>
+      <form id="revise-form" class="card">
+        <label for="corrections" id="review-q1"></label>
+        <textarea id="corrections" rows="4" maxlength="4000" placeholder="Example: we've only served dental groups, not hospitals. Pricing starts at $3,000, not $2,000."></textarea>
+        <button type="submit" class="ghost">Update the brief</button>
+      </form>
+      <form id="submit-form" class="card">
+        <fieldset>
+          <legend id="review-q2"></legend>
+          <label class="inline"><input type="radio" name="share" value="Yes"> Yes</label>
+          <label class="inline"><input type="radio" name="share" value="No"> No</label>
+        </fieldset>
+        <button type="submit">Confirm and submit</button>
+      </form>
+    </section>
+
+    <section id="done-view" hidden>
+      <div class="card">
+        <h2>Submitted</h2>
+        <p>Your brief is with Sage for review. He checks every profile before anything else happens.</p>
+        <p>No client introductions happen until you're approved and a referral agreement is signed. Sage will reach out if he needs more information.</p>
+      </div>
+    </section>
+
+    <p id="working" class="working" hidden><span class="dot"></span> <span id="working-label">Thinking</span></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

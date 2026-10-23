@@ -1,0 +1,20 @@
+{
+  "fields": [
+    { "name": "contact_name", "label": "Name", "type": "text", "required": true },
+    { "name": "email", "label": "Email", "type": "email", "required": true },
+    { "name": "phone", "label": "Phone", "type": "tel", "required": false },
+    { "name": "company_name", "label": "Business name", "hint": "Solo vendors can use their own name.", "type": "text", "required": true },
+    {
+      "name": "vendor_types", "label": "Vendor type", "hint": "Pick all that apply.", "type": "multiselect", "required": true,
+      "options": ["AI developer", "voice agent builder", "Chief AI Officer", "fractional Chief AI Officer", "AI consultant", "AI automation specialist", "AI educator", "other"]
+    },
+    { "name": "primary_offer", "label": "The one service you most want clients for", "type": "textarea", "required": true },
+    { "name": "website", "label": "Website", "hint": "Or type \"none\".", "type": "text", "required": false },
+    { "name": "links", "label": "Links to proof and channels", "hint": "Portfolio, demo, case study, YouTube, Instagram, LinkedIn, other. One per line.", "type": "textarea", "required": false },
+    { "name": "source", "label": "How did you hear about Sage's network?", "type": "text", "required": false },
+    {
+      "name": "notice_ack", "label": "An AI assistant working for Sage will interview me. My answers and a transcript are saved for Sage's review. I won't share confidential client information.",
+      "type": "checkbox", "required": true, "crm_field": "notice_ack_at"
+    }
+  ]
+}

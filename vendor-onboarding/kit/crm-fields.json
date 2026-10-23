@@ -1,0 +1,430 @@
+{
+  "table": "Vendors",
+  "fields": [
+    {
+      "name": "contact_name",
+      "type": "singleLineText",
+      "group": "form",
+      "description": "Vendor's name (primary field)"
+    },
+    {
+      "name": "email",
+      "type": "email",
+      "group": "form",
+      "description": ""
+    },
+    {
+      "name": "phone",
+      "type": "phoneNumber",
+      "group": "form",
+      "description": ""
+    },
+    {
+      "name": "company_name",
+      "type": "singleLineText",
+      "group": "form",
+      "description": "Business name, or the vendor's own name if solo"
+    },
+    {
+      "name": "vendor_types",
+      "type": "multipleSelects",
+      "group": "form",
+      "description": "",
+      "options": {
+        "choices": [
+          {
+            "name": "AI developer"
+          },
+          {
+            "name": "voice agent builder"
+          },
+          {
+            "name": "Chief AI Officer"
+          },
+          {
+            "name": "fractional Chief AI Officer"
+          },
+          {
+            "name": "AI consultant"
+          },
+          {
+            "name": "AI automation specialist"
+          },
+          {
+            "name": "AI educator"
+          },
+          {
+            "name": "other"
+          }
+        ]
+      }
+    },
+    {
+      "name": "primary_offer",
+      "type": "multilineText",
+      "group": "form",
+      "description": "The one service the vendor most wants clients for"
+    },
+    {
+      "name": "website",
+      "type": "singleLineText",
+      "group": "form",
+      "description": "URL or 'none'"
+    },
+    {
+      "name": "links",
+      "type": "multilineText",
+      "group": "form",
+      "description": "Proof and channel links, one per line"
+    },
+    {
+      "name": "source",
+      "type": "singleLineText",
+      "group": "form",
+      "description": "How they heard about Sage's network"
+    },
+    {
+      "name": "notice_ack_at",
+      "type": "dateTime",
+      "group": "form",
+      "description": "When the vendor checked the AI-interview notice",
+      "options": {
+        "dateFormat": {
+          "name": "iso"
+        },
+        "timeFormat": {
+          "name": "24hour"
+        },
+        "timeZone": "America/Los_Angeles"
+      }
+    },
+    {
+      "name": "offer_description",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q1. "
+    },
+    {
+      "name": "delivery_type",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q1. "
+    },
+    {
+      "name": "excluded_scope",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q1. "
+    },
+    {
+      "name": "icp_industries",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q2. "
+    },
+    {
+      "name": "icp_size",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q2. "
+    },
+    {
+      "name": "icp_basis",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q2. served, target, or both"
+    },
+    {
+      "name": "first_contact_role",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q3. "
+    },
+    {
+      "name": "budget_owner",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q3. "
+    },
+    {
+      "name": "core_pain",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q4. "
+    },
+    {
+      "name": "current_workaround",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q4. "
+    },
+    {
+      "name": "customer_language",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q4. "
+    },
+    {
+      "name": "buying_triggers",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q5. "
+    },
+    {
+      "name": "visible_signals",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q6. "
+    },
+    {
+      "name": "ask_to_confirm",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q6. "
+    },
+    {
+      "name": "proof",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q7. Problem, deliverable, result, type (paid or demo), link"
+    },
+    {
+      "name": "public_ok",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q7. What may be shared publicly"
+    },
+    {
+      "name": "fit_requirements",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q8. "
+    },
+    {
+      "name": "pricing",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q8. Model, range, unit"
+    },
+    {
+      "name": "min_engagement",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q8. "
+    },
+    {
+      "name": "hard_no",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q8. "
+    },
+    {
+      "name": "differentiators",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q9. "
+    },
+    {
+      "name": "objections",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q9. "
+    },
+    {
+      "name": "never_promise",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q9. "
+    },
+    {
+      "name": "next_step",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q10. "
+    },
+    {
+      "name": "intro_contact",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q10. "
+    },
+    {
+      "name": "availability",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q10. "
+    },
+    {
+      "name": "start_date",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Q10. "
+    },
+    {
+      "name": "referral_openness",
+      "type": "singleSelect",
+      "group": "interview",
+      "description": "Closing question",
+      "options": {
+        "choices": [
+          {
+            "name": "open"
+          },
+          {
+            "name": "not open"
+          },
+          {
+            "name": "needs discussion"
+          },
+          {
+            "name": "unknown"
+          },
+          {
+            "name": "skipped"
+          },
+          {
+            "name": "not asked"
+          }
+        ]
+      }
+    },
+    {
+      "name": "deal_preference",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Closing question: any stated preference"
+    },
+    {
+      "name": "questions_for_sage",
+      "type": "multilineText",
+      "group": "interview",
+      "description": "Questions the vendor asked that only Sage can answer"
+    },
+    {
+      "name": "match_send",
+      "type": "multilineText",
+      "group": "brief",
+      "description": "Send this vendor clients who..."
+    },
+    {
+      "name": "match_dont_send",
+      "type": "multilineText",
+      "group": "brief",
+      "description": "Don't send clients who..."
+    },
+    {
+      "name": "qualifying_questions",
+      "type": "multilineText",
+      "group": "brief",
+      "description": "Three to five, from fit requirements"
+    },
+    {
+      "name": "brief",
+      "type": "richText",
+      "group": "brief",
+      "description": "The vendor-confirmed client-finding brief (markdown)"
+    },
+    {
+      "name": "brief_confirmed_at",
+      "type": "dateTime",
+      "group": "brief",
+      "description": "",
+      "options": {
+        "dateFormat": {
+          "name": "iso"
+        },
+        "timeFormat": {
+          "name": "24hour"
+        },
+        "timeZone": "America/Los_Angeles"
+      }
+    },
+    {
+      "name": "field_status",
+      "type": "multilineText",
+      "group": "brief",
+      "description": "Per-field status: answered, unknown, skipped, or not asked (JSON)"
+    },
+    {
+      "name": "transcript",
+      "type": "multilineText",
+      "group": "brief",
+      "description": "Full interview transcript"
+    },
+    {
+      "name": "review_status",
+      "type": "singleSelect",
+      "group": "status",
+      "description": "Sage only. App sets Submitted on create.",
+      "options": {
+        "choices": [
+          {
+            "name": "Submitted"
+          },
+          {
+            "name": "Needs info"
+          },
+          {
+            "name": "Approved"
+          },
+          {
+            "name": "Declined"
+          }
+        ]
+      }
+    },
+    {
+      "name": "agreement_signed",
+      "type": "singleSelect",
+      "group": "status",
+      "description": "Sage only. App sets No on create.",
+      "options": {
+        "choices": [
+          {
+            "name": "Yes"
+          },
+          {
+            "name": "No"
+          }
+        ]
+      }
+    },
+    {
+      "name": "marketers_may_use",
+      "type": "singleSelect",
+      "group": "status",
+      "description": "Vendor's answer at review. Sage may change it.",
+      "options": {
+        "choices": [
+          {
+            "name": "Yes"
+          },
+          {
+            "name": "No"
+          }
+        ]
+      }
+    },
+    {
+      "name": "possible_duplicate",
+      "type": "multilineText",
+      "group": "pilot",
+      "description": "Existing record IDs matching email or website domain"
+    },
+    {
+      "name": "interview_minutes",
+      "type": "number",
+      "group": "pilot",
+      "description": "Form start to brief confirmed",
+      "options": {
+        "precision": 1
+      }
+    },
+    {
+      "name": "session_id",
+      "type": "singleLineText",
+      "group": "pilot",
+      "description": ""
+    }
+  ]
+}

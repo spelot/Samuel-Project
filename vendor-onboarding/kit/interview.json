@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "opening": "I'm Sage's AI onboarding assistant. I'll help build a profile so Sage and his marketers know which clients to find for you. This conversation is saved for Sage's review. We'll focus on one service. Please don't share confidential client details. You can skip any question or come back later.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What exactly does a client get from this service?",
+      "followups": ["Is it an assessment, a build, training, or ongoing work?", "What's not included?"],
+      "fields": ["offer_description", "delivery_type", "excluded_scope"]
+    },
+    {
+      "id": 2,
+      "question": "Describe the business that's the best fit for it.",
+      "followups": ["Which industries and what size?", "Are these clients you've served, or ones you want?"],
+      "fields": ["icp_industries", "icp_size", "icp_basis"]
+    },
+    {
+      "id": 3,
+      "question": "Who decides to buy, and who deals with the problem day to day?",
+      "followups": ["Who should we contact first?", "Who approves the budget?"],
+      "fields": ["first_contact_role", "budget_owner"]
+    },
+    {
+      "id": 4,
+      "question": "What's going wrong in that business when they need you?",
+      "followups": ["What are they doing about it today?", "How do they describe it in their own words?"],
+      "fields": ["core_pain", "current_workaround", "customer_language"]
+    },
+    {
+      "id": 5,
+      "question": "What makes them ready to act now instead of later?",
+      "followups": ["What separates someone curious from someone ready to buy?"],
+      "fields": ["buying_triggers"]
+    },
+    {
+      "id": 6,
+      "question": "How could a marketer spot a business that might need this?",
+      "followups": ["What can we see from the outside?", "What would we have to ask them?"],
+      "fields": ["visible_signals", "ask_to_confirm"],
+      "unknown_is_common": true
+    },
+    {
+      "id": 7,
+      "question": "Tell me about a relevant project: the problem, what you delivered, and what changed.",
+      "followups": ["Was it paid client work or a demo?", "What can we share publicly?"],
+      "fields": ["proof", "public_ok"]
+    },
+    {
+      "id": 8,
+      "question": "What makes a client a good fit, and what makes one a bad fit?",
+      "followups": ["How is this priced, and what's the smallest engagement you take?", "Anything you won't do?"],
+      "fields": ["fit_requirements", "pricing", "min_engagement", "hard_no"]
+    },
+    {
+      "id": 9,
+      "question": "Why should a client pick you, and what concerns do prospects raise?",
+      "followups": ["What should a marketer never promise?"],
+      "fields": ["differentiators", "objections", "never_promise"],
+      "unknown_is_common": true
+    },
+    {
+      "id": 10,
+      "question": "When we find a qualified prospect, what should happen next?",
+      "followups": ["Are you taking this kind of work now?", "When could you start?"],
+      "fields": ["next_step", "intro_contact", "availability", "start_date"]
+    }
+  ],
+  "closing": {
+    "question": "Are you open to a written referral agreement if Sage introduces a client? Do you have a preference Sage should know?",
+    "fields": ["referral_openness", "deal_preference"],
+    "values": ["open", "not open", "needs discussion"]
+  },
+  "role_clarifications": {
+    "AI consultant": "Do you advise only, or also implement?",
+    "Chief AI Officer": "Strategy, ongoing leadership, or both?",
+    "fractional Chief AI Officer": "Strategy, ongoing leadership, or both?",
+    "AI educator": "Is this live training, a course, or coaching?",
+    "AI automation specialist": "Do you build and hand off, or build and maintain?"
+  },
+  "review_questions": [
+    "Is this accurate? What should we correct?",
+    "May Sage share this brief with his marketers?"
+  ]
+}
